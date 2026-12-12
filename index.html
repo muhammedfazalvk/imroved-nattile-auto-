@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nattile Auto — easy local auto-rickshaw booking for rural Kerala." />
+  <meta name="theme-color" content="#14432f" />
+  <title>Nattile Auto | നാട്ടിലെ ഓട്ടോ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@700;800&family=Baloo+Chettan+2:wght@700;800&family=Baloo+Chettan+2:wght@700;800&family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Malayalam:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Nattile Auto home">
+      <span class="brand-mark">നാ</span>
+      <span><strong>Nattile Auto</strong><small>നാട്ടിലെ ഓട്ടോ</small></span>
+    </a>
+    <nav class="desktop-nav"><a href="#book" data-en="Book" data-ml="ബുക്ക്">Book</a><a href="#contacts" data-en="Drivers" data-ml="ഡ്രൈവർമാർ">Drivers</a><a href="#history" data-en="History" data-ml="ചരിത്രം">History</a><a href="#safety" data-en="Safety" data-ml="സുരക്ഷ">Safety</a></nav>
+    <div class="header-actions">
+      <button class="language-toggle" id="languageToggle" type="button">മലയാളം</button>
+      <a class="driver-link" href="#driver" data-en="Drive with us" data-ml="ഡ്രൈവറായി ചേരൂ">Drive with us</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <h1 data-en="Your local ride,<br><em>just a tap away.</em>" data-ml="നാട്ടിലെ യാത്ര ഇനി<br><em>വിരൽത്തുമ്പിൽ.</em>">Your local ride,<br><em>just a tap away.</em></h1>
+        <p class="hero-description" data-en="Write your ride request in seconds and send it to an auto driver you know." data-ml="യാത്രാ അഭ്യർത്ഥന നിമിഷങ്ങൾക്കുള്ളിൽ തയ്യാറാക്കി പരിചയമുള്ള ഓട്ടോ ഡ്രൈവർക്ക് അയക്കൂ.">Write your ride request in seconds and send it to an auto driver you know.</p>
+        <div class="hero-points">
+          <span><b>✓</b><span data-en="Local drivers" data-ml="നാട്ടിലെ ഡ്രൈവർമാർ">Local drivers</span></span>
+          <span><b>✓</b><span data-en="Simple booking" data-ml="എളുപ്പത്തിലുള്ള ബുക്കിംഗ്">Simple booking</span></span>
+          <span><b>✓</b><span data-en="Made for Kerala" data-ml="കേരളത്തിനായി ഒരുക്കിയത്">Made for Kerala</span></span>
+        </div>
+      </div>
+
+      <div class="booking-card" id="book">
+        <div class="card-heading">
+          <div><h2 data-en="Request a ride" data-ml="യാത്ര അഭ്യർത്ഥിക്കൂ">Request a ride</h2></div>
+          <div class="auto-icon">🛺</div>
+        </div>
+        <form id="bookingForm">
+          <label for="district" data-en="District" data-ml="ജില്ല">District</label><select id="district" required><option value="" data-en="Select district" data-ml="ജില്ല തിരഞ്ഞെടുക്കൂ">Select district</option><option value="Thiruvananthapuram" data-en="Thiruvananthapuram" data-ml="തിരുവനന്തപുരം">Thiruvananthapuram</option><option value="Kollam" data-en="Kollam" data-ml="കൊല്ലം">Kollam</option><option value="Pathanamthitta" data-en="Pathanamthitta" data-ml="പത്തനംതിട്ട">Pathanamthitta</option><option value="Alappuzha" data-en="Alappuzha" data-ml="ആലപ്പുഴ">Alappuzha</option><option value="Kottayam" data-en="Kottayam" data-ml="കോട്ടയം">Kottayam</option><option value="Idukki" data-en="Idukki" data-ml="ഇടുക്കി">Idukki</option><option value="Ernakulam" data-en="Ernakulam" data-ml="എറണാകുളം">Ernakulam</option><option value="Thrissur" data-en="Thrissur" data-ml="തൃശ്ശൂർ">Thrissur</option><option value="Palakkad" data-en="Palakkad" data-ml="പാലക്കാട്">Palakkad</option><option value="Malappuram" data-en="Malappuram" data-ml="മലപ്പുറം">Malappuram</option><option value="Kozhikode" data-en="Kozhikode" data-ml="കോഴിക്കോട്">Kozhikode</option><option value="Wayanad" data-en="Wayanad" data-ml="വയനാട്">Wayanad</option><option value="Kannur" data-en="Kannur" data-ml="കണ്ണൂർ">Kannur</option><option value="Kasaragod" data-en="Kasaragod" data-ml="കാസർഗോഡ്">Kasaragod</option></select>
+          <label for="pickup" data-en="Pickup location" data-ml="എവിടെ നിന്നാണ്?">Pickup location</label>
+          <div class="field-wrap"><span class="field-dot pickup-dot"></span><input id="pickup" required placeholder="e.g. Vadakara bus stand" data-en-placeholder="e.g. Vadakara bus stand" data-ml-placeholder="ഉദാ: വടകര ബസ് സ്റ്റാൻഡ്"></div>
+          <div class="route-row"><div class="route-line"></div><button type="button" id="swap" class="swap" data-en="⇅ Swap" data-ml="⇅ മാറ്റുക">⇅ Swap</button></div>
+          <label for="destination" data-en="Drop location" data-ml="എവിടേക്കാണ്?">Drop location</label>
+          <div class="field-wrap"><span class="field-dot drop-dot"></span><input id="destination" required placeholder="e.g. Your home / town" data-en-placeholder="e.g. Your home / town" data-ml-placeholder="ഉദാ: വീട് / ടൗൺ"></div>
+          <div class="form-row">
+            <div><label for="when" data-en="When?" data-ml="എപ്പോൾ?">When?</label><select id="when"><option value="now" data-en="Ride now" data-ml="ഇപ്പോൾ">Ride now</option><option value="later" data-en="Schedule later" data-ml="പിന്നീട്">Schedule later</option></select></div>
+            <div><label for="passengers" data-en="Passengers" data-ml="യാത്രക്കാർ">Passengers</label><select id="passengers"><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
+          </div>
+          <div id="timeField" class="time-field" hidden><label for="rideTime" data-en="Date and time" data-ml="തീയതിയും സമയവും">Date and time</label><input type="datetime-local" id="rideTime"></div>
+          <button class="primary-button" type="submit"><span data-en="Create ride request" data-ml="അഭ്യർത്ഥന തയ്യാറാക്കൂ">Create ride request</span><span>→</span></button>
+          <p class="demo-note" data-en="No driver is contacted until you send the message" data-ml="നിങ്ങൾ സന്ദേശം അയക്കുന്നതുവരെ ഡ്രൈവറെ ബന്ധപ്പെടില്ല">No driver is contacted until you send the message</p>
+        </form>
+        <div id="result" class="result" hidden>
+          <strong data-en="Your request is ready" data-ml="നിങ്ങളുടെ അഭ്യർത്ഥന തയ്യാറായി">Your request is ready</strong>
+          <p id="summary"></p>
+          <a id="whatsapp" class="wa-button" target="_blank" rel="noopener" data-en="Send on WhatsApp" data-ml="വാട്സ്ആപ്പിൽ അയക്കൂ">Send on WhatsApp</a>
+          <button type="button" id="copy" class="copy-button" data-en="Copy message" data-ml="സന്ദേശം പകർത്തൂ">Copy message</button>
+          <button type="button" id="track" class="copy-button" data-en="Show tracking demo" data-ml="ട്രാക്കിംഗ് ഡെമോ കാണൂ">Show tracking demo</button>
+          <div id="tracker" class="tracker" hidden><small data-en="Simulation, not a real auto location" data-ml="ഇത് ഡെമോ മാത്രം, യഥാർത്ഥ ഓട്ടോയുടെ സ്ഥാനമല്ല">Simulation, not a real auto location</small><div class="road"><span id="auto">🛺</span></div><p id="trackStatus" role="status"></p></div>
+          <a id="liveLocation" class="live-link" target="_blank" rel="noopener" data-en="Ask driver for live location" data-ml="ഡ്രൈവറോട് ലൈവ് ലൊക്കേഷൻ ചോദിക്കൂ">Ask driver for live location</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" id="benefits">
+      <div><span data-en="Built for village routes" data-ml="ഗ്രാമീണ റോഡുകൾക്കായി">Built for village routes</span></div>
+      <div><span data-en="Connect with local drivers" data-ml="പ്രാദേശിക ഡ്രൈവർമാരുമായി ബന്ധപ്പെടാം">Connect with local drivers</span></div>
+      <div><span data-en="Easy for everyone" data-ml="എല്ലാവർക്കും എളുപ്പം">Easy for everyone</span></div>
+    </section>
+
+    <section class="section how-section" id="how">
+      <div class="section-intro"><h2 data-en="From your doorstep<br>to your destination." data-ml="വീട്ടുപടിക്കൽ നിന്ന്<br>ലക്ഷ്യസ്ഥാനത്തേക്ക്.">From your doorstep<br>to your destination.</h2><p data-en="No complicated process. Just tell us where you are and where you need to go." data-ml="സങ്കീർണ്ണമായ നടപടികളില്ല. നിങ്ങൾ എവിടെയാണെന്നും എവിടേക്ക് പോകണമെന്നും മാത്രം പറയൂ.">No complicated process. Just tell us where you are and where you need to go.</p></div>
+      <div class="steps">
+        <article class="step-card"><div class="step-number">01</div><div class="step-emoji">📍</div><h3 data-en="Choose your locations" data-ml="സ്ഥലങ്ങൾ തിരഞ്ഞെടുക്കൂ">Choose your locations</h3><p data-en="Enter your pickup point and destination." data-ml="യാത്ര തുടങ്ങുന്ന സ്ഥലവും ലക്ഷ്യസ്ഥാനവും നൽകൂ.">Enter your pickup point and destination.</p></article>
+        <article class="step-card"><div class="step-number">02</div><div class="step-emoji">🛺</div><h3 data-en="Send it to a driver" data-ml="ഡ്രൈവർക്ക് അയക്കൂ">Send it to a driver</h3><p data-en="Share the request on WhatsApp with your local driver." data-ml="നാട്ടിലെ ഡ്രൈവർക്ക് വാട്സ്ആപ്പിൽ അഭ്യർത്ഥന അയക്കൂ.">Share the request on WhatsApp with your local driver.</p></article>
+        <article class="step-card"><div class="step-number">03</div><div class="step-emoji">🌴</div><h3 data-en="Enjoy your ride" data-ml="സന്തോഷത്തോടെ യാത്ര ചെയ്യൂ">Enjoy your ride</h3><p data-en="Meet your driver and travel to your destination." data-ml="ഡ്രൈവറെ കണ്ടുമുട്ടി ലക്ഷ്യസ്ഥാനത്തേക്ക് യാത്ര ചെയ്യൂ.">Meet your driver and travel to your destination.</p></article>
+      </div>
+    </section>
+
+    <section class="section panel" id="contacts"><h2 data-en="Driver contacts" data-ml="ഡ്രൈവർ കോൺടാക്റ്റുകൾ">Driver contacts</h2><p data-en="Save drivers you know. They stay on this device only." data-ml="പരിചയമുള്ള ഡ്രൈവർമാരെ സേവ് ചെയ്യൂ. വിവരങ്ങൾ ഈ ഉപകരണത്തിൽ മാത്രം.">Save drivers you know. They stay on this device only.</p><form id="driverForm" class="driver-form"><input id="dName" required maxlength="40" placeholder="Driver name" data-en-placeholder="Driver name" data-ml-placeholder="ഡ്രൈവറുടെ പേര്"><input id="dPhone" required type="tel" pattern="[6-9][0-9]{9}" placeholder="10-digit mobile" data-en-placeholder="10-digit mobile" data-ml-placeholder="10 അക്ക മൊബൈൽ"><select id="dDistrict" required><option value="" data-en="Select district" data-ml="ജില്ല തിരഞ്ഞെടുക്കൂ">Select district</option><option value="Thiruvananthapuram" data-en="Thiruvananthapuram" data-ml="തിരുവനന്തപുരം">Thiruvananthapuram</option><option value="Kollam" data-en="Kollam" data-ml="കൊല്ലം">Kollam</option><option value="Pathanamthitta" data-en="Pathanamthitta" data-ml="പത്തനംതിട്ട">Pathanamthitta</option><option value="Alappuzha" data-en="Alappuzha" data-ml="ആലപ്പുഴ">Alappuzha</option><option value="Kottayam" data-en="Kottayam" data-ml="കോട്ടയം">Kottayam</option><option value="Idukki" data-en="Idukki" data-ml="ഇടുക്കി">Idukki</option><option value="Ernakulam" data-en="Ernakulam" data-ml="എറണാകുളം">Ernakulam</option><option value="Thrissur" data-en="Thrissur" data-ml="തൃശ്ശൂർ">Thrissur</option><option value="Palakkad" data-en="Palakkad" data-ml="പാലക്കാട്">Palakkad</option><option value="Malappuram" data-en="Malappuram" data-ml="മലപ്പുറം">Malappuram</option><option value="Kozhikode" data-en="Kozhikode" data-ml="കോഴിക്കോട്">Kozhikode</option><option value="Wayanad" data-en="Wayanad" data-ml="വയനാട്">Wayanad</option><option value="Kannur" data-en="Kannur" data-ml="കണ്ണൂർ">Kannur</option><option value="Kasaragod" data-en="Kasaragod" data-ml="കാസർഗോഡ്">Kasaragod</option></select><button class="action" data-en="Add driver" data-ml="ചേർക്കൂ">Add driver</button></form><ul id="driverList" class="cards"></ul></section>
+<section class="section panel" id="history"><h2 data-en="Booking history" data-ml="ബുക്കിംഗ് ചരിത്രം">Booking history</h2><p data-en="Demo: requests you created on this device. They are not confirmed bookings." data-ml="ഡെമോ: ഈ ഉപകരണത്തിൽ തയ്യാറാക്കിയ അഭ്യർത്ഥനകൾ. ഇവ സ്ഥിരീകരിച്ച ബുക്കിംഗുകളല്ല.">Demo: requests you created on this device. They are not confirmed bookings.</p><ul id="historyList" class="cards"></ul><button type="button" id="clearHistory" class="action" data-en="Clear history" data-ml="ചരിത്രം മായ്ക്കൂ">Clear history</button></section>
+<section class="section panel" id="safety"><h2 data-en="Ride safely" data-ml="സുരക്ഷിത യാത്ര">Ride safely</h2><ul class="tips"><li data-en="Check the auto number before you get in." data-ml="കയറുന്നതിന് മുമ്പ് ഓട്ടോ നമ്പർ പരിശോധിക്കൂ.">Check the auto number before you get in.</li><li data-en="Share your trip and the auto number with family." data-ml="യാത്രാവിവരവും ഓട്ടോ നമ്പറും വീട്ടുകാരുമായി പങ്കിടൂ.">Share your trip and the auto number with family.</li><li data-en="Agree on the fare or ask for the meter before starting." data-ml="യാത്ര തുടങ്ങും മുമ്പ് നിരക്ക് ഉറപ്പിക്കൂ, അല്ലെങ്കിൽ മീറ്റർ ഇടാൻ പറയൂ.">Agree on the fare or ask for the meter before starting.</li><li data-en="At night, travel with a driver you know when possible." data-ml="രാത്രിയിൽ കഴിയുമെങ്കിൽ പരിചയമുള്ള ഡ്രൈവറോടൊപ്പം യാത്ര ചെയ്യൂ.">At night, travel with a driver you know when possible.</li></ul><div class="sos"><a href="tel:112"><b>112</b><span data-en="Emergency" data-ml="അടിയന്തര സഹായം">Emergency</span></a><a href="tel:108"><b>108</b><span data-en="Ambulance" data-ml="ആംബുലൻസ്">Ambulance</span></a><a href="tel:181"><b>181</b><span data-en="Women helpline" data-ml="വനിതാ ഹെൽപ്പ്‌ലൈൻ">Women helpline</span></a></div></section>
+    <section class="driver-banner" id="driver">
+      <div class="driver-art">🛺</div>
+      <div><h2 data-en="Bring more local rides<br>your way." data-ml="കൂടുതൽ യാത്രകൾ<br>നിങ്ങളിലേക്ക് എത്തട്ടെ.">Bring more local rides<br>your way.</h2><p data-en="Join the Nattile Auto community and help people in your area travel with ease." data-ml="നാട്ടിലെ ഓട്ടോ കൂട്ടായ്മയിൽ ചേരൂ. നിങ്ങളുടെ നാട്ടിലെ ആളുകൾക്ക് യാത്ര എളുപ്പമാക്കൂ.">Join the Nattile Auto community and help people in your area travel with ease.</p><a class="light-button" href="mailto:hello@nattileauto.example?subject=Driver%20registration"><span data-en="Register as a driver" data-ml="ഡ്രൈവറായി രജിസ്റ്റർ ചെയ്യൂ">Register as a driver</span> <span>↗</span></a></div>
+    </section>
+
+    <section class="closing-note"><div class="closing-leaf">✳</div><h2 data-en="Small trips. Stronger communities." data-ml="ചെറിയ യാത്രകൾ. കരുത്തുറ്റ നാട്ടുകൂട്ടങ്ങൾ.">Small trips. Stronger communities.</h2><p data-en="Made with care for the roads and people of Kerala." data-ml="കേരളത്തിന്റെ വഴികൾക്കും നാട്ടുകാർക്കുമായി സ്നേഹത്തോടെ.">Made with care for the roads and people of Kerala.</p></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">നാ</span><span><strong>Nattile Auto</strong><small>നാട്ടിലെ ഓട്ടോ</small></span></a><span>© 2026 Nattile Auto · <span data-en="A local ride initiative" data-ml="നാട്ടിലെ യാത്രാ സംരംഭം">A local ride initiative</span></span><a href="mailto:hello@nattileauto.example" data-en="Contact" data-ml="ബന്ധപ്പെടുക">Contact</a></footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
